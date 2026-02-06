@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeoCharta | Advanced Spatial Intelligence</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <canvas id="grid-canvas"></canvas>
+    
+    <div class="noise-overlay"></div>
+
+    <nav class="navbar matte-glass">
+        <div class="nav-inner container">
+            <div class="logo">
+                <i data-lucide="layers-3"></i>
+                <div class="logo-text">
+                    GEO<span>CHARTA</span>
+                    <small>SPATIAL LABS</small>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#platform">Platform</a></li>
+                <li><a href="#solutions">Çözümler</a></li>
+                <li><a href="projects.html" class="active-link">Projeler & Makaleler</a></li>
+                <li><a href="#stack">Teknoloji</a></li>
+                <li><a href="#faq">SSS</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#contact" class="btn-primary">Sisteme Erişim</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <div class="status-badge" data-aos="fade-right">
+                        <span class="pulse-dot"></span> Sistem Çevrimiçi: v2.4.0
+                    </div>
+                    <h1 data-aos="fade-up">Gezegeni Veriyle <br> <span class="text-gradient">Yeniden İnşa Edin.</span></h1>
+                    <p data-aos="fade-up" data-aos-delay="100">
+                        GeoCharta, ArcGIS Pro ve AutoCAD mimarisini birleştirerek karmaşık coğrafi verileri stratejik içgörülere dönüştürür.
+                        Mühendislik hassasiyetiyle doğayı modelliyoruz.
+                    </p>
+                    
+                    <div class="hero-cta" data-aos="fade-up" data-aos-delay="200">
+                        <a href="#projects" class="btn-primary">Portföyü İncele <i data-lucide="arrow-right"></i></a>
+                        <a href="#" class="btn-secondary">Teknik Doküman (PDF)</a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <strong>500+ GB</strong>
+                            <span>İşlenen Uydu Verisi</span>
+                        </div>
+                        <div class="stat-separator"></div>
+                        <div class="stat-item">
+                            <strong>%99.8</strong>
+                            <span>Topolojik Doğruluk</span>
+                        </div>
+                        <div class="stat-separator"></div>
+                        <div class="stat-item">
+                            <strong>24/7</strong>
+                            <span>Otomatik İzleme</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-interface" data-aos="zoom-in">
+                    <div class="matte-card terminal-window">
+                        <div class="terminal-header">
+                            <div class="dots"><span></span><span></span><span></span></div>
+                            <div class="title">geocharta_engine.py</div>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="line"><span class="cmd">></span> import arcpy</div>
+                            <div class="line"><span class="cmd">></span> from geocharta import SpatialAnalyst</div>
+                            <div class="line"><span class="cmd">></span> env.workspace = "C:/GIS/Projects/Forest_Fire"</div>
+                            <div class="line"><span class="cmd">></span> print("Initializing Raster Processing...")</div>
+                            <div class="line success">[OK] Sentinel-2 Data Loaded.</div>
+                            <div class="line success">[OK] NDVI Calculation Complete.</div>
+                            <div class="line warning">[INFO] Slope Analysis in progress...</div>
+                            <div class="line blink">_</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="stack" class="tech-stack-section">
+            <div class="container">
+                <p class="stack-label">GÜÇ ALDIĞIMIZ ALTYAPI</p>
+                <div class="stack-grid">
+                    <div class="tech-item"><i data-lucide="cpu"></i> ArcGIS Pro</div>
+                    <div class="tech-item"><i data-lucide="box"></i> AutoCAD 3D</div>
+                    <div class="tech-item"><i data-lucide="globe"></i> QGIS</div>
+                    <div class="tech-item"><i data-lucide="code"></i> Python (ArcPy)</div>
+                    <div class="tech-item"><i data-lucide="database"></i> PostGIS</div>
+                    <div class="tech-item"><i data-lucide="server"></i> GeoServer</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="solutions" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Mekansal Çözümler</h2>
+                    <p>Sorunlara kuş bakışı değil, veri derinliğinden bakıyoruz.</p>
+                </div>
+
+                <div class="solutions-grid">
+                    <div class="matte-card solution-card" data-aos="fade-up">
+                        <div class="icon-wrapper"><i data-lucide="satellite"></i></div>
+                        <h3>Uzaktan Algılama (RS)</h3>
+                        <p>Sentinel ve Landsat uydu görüntüleri kullanılarak yapılan spektral analizler.</p>
+                        <ul class="feature-list">
+                            <li>NDVI (Bitki Sağlığı) İndeksleri</li>
+                            <li>LULC (Arazi Örtüsü) Sınıflandırma</li>
+                            <li>Yüzey Sıcaklığı Haritaları</li>
+                        </ul>
+                    </div>
+
+                    <div class="matte-card solution-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="icon-wrapper"><i data-lucide="waves"></i></div>
+                        <h3>Hidrolojik Modelleme</h3>
+                        <p>Su kaynaklarının yönetimi ve taşkın risklerinin simülasyonu.</p>
+                        <ul class="feature-list">
+                            <li>Havza ve Alt Havza Sınırları</li>
+                            <li>Akış Yönü ve Birikim Analizleri</li>
+                            <li>HEC-RAS Entegrasyonu</li>
+                        </ul>
+                    </div>
+
+                    <div class="matte-card solution-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="icon-wrapper"><i data-lucide="map-pin"></i></div>
+                        <h3>Yer Seçimi Analizi</h3>
+                        <p>Çok kriterli karar verme (MCDM) yöntemleri ile en uygun lokasyon tespiti.</p>
+                        <ul class="feature-list">
+                            <li>Ağırlıklı Çakıştırma (Weighted Overlay)</li>
+                            <li>Ulaşılabilirlik Analizleri</li>
+                            <li>Jeolojik Uygunluk Matrisi</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section bg-darker">
+            <div class="container">
+                <div class="section-header">
+                    <h2>İş Akış Metodolojisi</h2>
+                    <p>Ham veriden nihai karara giden yol haritası.</p>
+                </div>
+                
+                <div class="timeline">
+                    <div class="timeline-item" data-aos="fade-right">
+                        <div class="timeline-number">01</div>
+                        <div class="timeline-content">
+                            <h4>Veri Toplama & Standardizasyon</h4>
+                            <p>Farklı kaynaklardan (LiDAR, GPS, Drone) gelen verilerin ITRF-96 koordinat sistemine dönüştürülmesi ve topolojik hataların (Overshoot/Undershoot) temizlenmesi.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-aos="fade-left">
+                        <div class="timeline-number">02</div>
+                        <div class="timeline-content">
+                            <h4>Mekansal Analiz & İşleme</h4>
+                            <p>ArcGIS Geoprocessing araçları kullanılarak Buffer, Clip, Intersect ve Merge işlemlerinin uygulanması. Veritabanı (GDB) tasarımı ve öznitelik verilerinin girilmesi.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-aos="fade-right">
+                        <div class="timeline-number">03</div>
+                        <div class="timeline-content">
+                            <h4>Görselleştirme & Sunum</h4>
+                            <p>Analiz sonuçlarının kartografik kurallara uygun haritalara dönüştürülmesi, lejant ve ölçek eklenmesi. Web tabanlı Dashboard veya PDF rapor çıktısı.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Vaka Analizleri</h2>
+                </div>
+                
+                <div class="project-showcase">
+                    <div class="project-row" data-aos="fade-up">
+                        <div class="project-img">
+                            <img src="https://images.unsplash.com/photo-1518544806308-144a9918712c?q=80&w=2070" alt="Forest Project">
+                            <div class="img-badge">ORMANCILIK</div>
+                        </div>
+                        <div class="project-details matte-card">
+                            <h3>Yangın Riski ve Müdahale Planı</h3>
+                            <p class="desc">Antalya bölgesindeki ormanlık alanların eğim, bakı ve bitki yoğunluğuna göre risk derecelendirmesi. Yol ağlarına yakınlık analizi ile en hızlı müdahale rotalarının belirlenmesi.</p>
+                            <div class="tech-tags">
+                                <span>Network Analyst</span>
+                                <span>Raster Calculator</span>
+                                <span>DEM</span>
+                            </div>
+                            <a href="#" class="btn-link">Raporu İndir <i data-lucide="download"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="project-row reverse" data-aos="fade-up">
+                        <div class="project-img">
+                            <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?q=80&w=2070" alt="Urban Project">
+                            <div class="img-badge">ŞEHİR PLANLAMA</div>
+                        </div>
+                        <div class="project-details matte-card">
+                            <h3>Akıllı Şehir Altyapı Entegrasyonu</h3>
+                            <p class="desc">Mevcut kanalizasyon ve elektrik hatlarının AutoCAD ortamından ArcGIS'e aktarılması. Çakışma analizleri (Clash Detection) ile altyapı arızalarının önceden tespiti.</p>
+                            <div class="tech-tags">
+                                <span>CAD to GIS</span>
+                                <span>3D Analyst</span>
+                                <span>Utility Network</span>
+                            </div>
+                            <a href="#" class="btn-link">Raporu İndir <i data-lucide="download"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="section">
+            <div class="container small-container">
+                <div class="section-header">
+                    <h2>Merak Edilenler</h2>
+                </div>
+                <div class="faq-list">
+                    <div class="faq-item matte-card" data-aos="fade-up">
+                        <h4><i data-lucide="help-circle"></i> Analizlerde hangi verileri kullanıyorsunuz?</h4>
+                        <p>Projenin gereksinimine göre Sentinel-2 (10m çözünürlük), Landsat 8/9 veya ticari yüksek çözünürlüklü uydu görüntüleri (Pleiades, SPOT) kullanıyoruz. Ayrıca HGK ve belediyelerden temin edilen vektör verileri de işliyoruz.</p>
+                    </div>
+                    <div class="faq-item matte-card" data-aos="fade-up" data-aos-delay="100">
+                        <h4><i data-lucide="help-circle"></i> AutoCAD çizimlerimi CBS'ye aktarabilir misiniz?</h4>
+                        <p>Evet, .DWG ve .DXF formatındaki CAD çizimlerinizi öznitelik verilerini (Attribute Data) koruyarak veya yeni veritabanı şemaları oluşturarak .SHP veya Geodatabase formatına dönüştürüyoruz.</p>
+                    </div>
+                    <div class="faq-item matte-card" data-aos="fade-up" data-aos-delay="200">
+                        <h4><i data-lucide="help-circle"></i> Çıktılar hangi formatta teslim ediliyor?</h4>
+                        <p>İhtiyacınıza göre; baskıya hazır yüksek DPI haritalar (PDF/TIFF), etkileşimli Web Haritaları, Google Earth (KMZ) dosyaları veya teknik rapor dokümanları sunuyoruz.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer matte-glass">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>GEO<span>CHARTA</span></h3>
+                <p>Mekansal zeka ve mühendislik çözümleri ile veriyi geleceğe taşıyoruz.</p>
+                <div class="social-links">
+                    <a href="#"><i data-lucide="linkedin"></i></a>
+                    <a href="#"><i data-lucide="github"></i></a>
+                    <a href="#"><i data-lucide="twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Hizmetler</h4>
+                <a href="#">Uzaktan Algılama</a>
+                <a href="#">Coğrafi Veri Yönetimi</a>
+                <a href="#">Web CBS (WebGIS)</a>
+                <a href="#">Danışmanlık</a>
+            </div>
+            <div class="footer-col">
+                <h4>Kaynaklar</h4>
+                <a href="#">Blog</a>
+                <a href="#">Açık Veri Kütüphanesi</a>
+                <a href="#">Python Scriptleri</a>
+                <a href="#">Kullanım Kılavuzu</a>
+            </div>
+            <div class="footer-col">
+                <h4>Yasal</h4>
+                <a href="#">Gizlilik Politikası</a>
+                <a href="#">Hizmet Şartları</a>
+                <a href="#">Çerez Politikası</a>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 GeoCharta Engineering. Tüm hakları saklıdır.</p>
+            <p class="sign">Designed for the Future.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

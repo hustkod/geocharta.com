@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeler & Kütüphane | GeoCharta</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    
+    <link rel="stylesheet" href="projects.css">
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <div class="bg-gradient-fixed"></div>
+    <div class="noise-overlay"></div>
+
+    <nav class="navbar matte-glass">
+        <div class="nav-inner container">
+            <div class="logo">
+                <i data-lucide="layers-3"></i>
+                <div class="logo-text">GEO<span>CHARTA</span><small>SPATIAL LABS</small></div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="projects.html" class="active">Projeler & Makaleler</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="index.html#contact" class="btn-primary">İletişim</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="projects-page">
+        <header class="page-header container">
+            <h1 data-aos="fade-down">Proje Kütüphanesi</h1>
+            <p data-aos="fade-up">ArcGIS analizleri, teknik makaleler ve saha çalışmaları arşivi.</p>
+        </header>
+
+        <section class="container">
+            <div class="library-grid">
+                
+                <article class="lib-card matte-card" data-aos="fade-up">
+                    <div class="lib-img">
+                        <img src="Untitled design11.png" alt="Proje">
+                        <span class="lib-tag">MAKALE</span>
+                    </div>
+                    <div class="lib-content">
+                        <h3>Antalya Havzası Taşkın Risk Analizi</h3>
+                        <p>HEC-RAS ve ArcGIS kullanılarak 100 yıllık taşkın debileri modellenmiş ve riskli alanlar tespit edilmiştir.</p>
+                        <a href="#" class="btn-secondary full-width">İncele <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="lib-card matte-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="lib-img">
+                        <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?q=80&w=2074" alt="Uydu">
+                        <span class="lib-tag">SİSTEM</span>
+                    </div>
+                    <div class="lib-content">
+                        <h3>Otomatik NDVI Hesaplama Aracı</h3>
+                        <p>Python (ArcPy) ile geliştirdiğim bu araç, Sentinel-2 görüntülerini tarayarak otomatik bitki sağlığı haritası üretir.</p>
+                        <a href="#" class="btn-secondary full-width">Kodları Gör <i data-lucide="github"></i></a>
+                    </div>
+                </article>
+
+                <article class="lib-card matte-card" data-aos="fade-up">
+                    <div class="lib-img">
+                        <img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?q=80&w=2070" alt="Planlama">
+                        <span class="lib-tag">PORTFÖY</span>
+                    </div>
+                    <div class="lib-content">
+                        <h3>Yer Seçimi Matrisi</h3>
+                        <p>Çok kriterli karar analizi (AHP) yöntemiyle, yeni hastane yapımı için en uygun lokasyon tespiti.</p>
+                        <a href="#" class="btn-secondary full-width">Rapor (PDF) <i data-lucide="file-text"></i></a>
+                    </div>
+                </article>
+
+                 <article class="lib-card matte-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="lib-img">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072" alt="Data">
+                        <span class="lib-tag">TEKNİK</span>
+                    </div>
+                    <div class="lib-content">
+                        <h3>PostGIS Veri Optimizasyonu</h3>
+                        <p>Milyonlarca nokta verisinin mekansal veritabanında nasıl optimize edildiğine dair inceleme.</p>
+                        <a href="#" class="btn-secondary full-width">Oku <i data-lucide="book-open"></i></a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer matte-glass">
+        <div class="container footer-bottom">
+            <p>&copy; 2026 GeoCharta Engineering.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="projects.js"></script>
+</body>
+</html>
